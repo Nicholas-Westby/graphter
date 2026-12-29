@@ -1,0 +1,263 @@
+Graphter
+Data, maps and acknowledgments
+
+The 2023 edition uses comparable country snapshots. The chart series span
+2000 through 2023. Source datasets can be revised. Graphter selects countries,
+rounds values, calculates comparisons and provides its own commentary. Missing
+values are left out. No data provider endorses these questions.
+
+World Development Indicators, World Bank and the agencies credited on each
+indicator page. See the series pages below for sources, definitions and terms.
+https://datatopics.worldbank.org/world-development-indicators/
+https://creativecommons.org/licenses/by/4.0/
+
+FAO, FAOSTAT Land Use. Inland water share is computed as inland waters divided
+by land plus inland waters, excluding coastal waters. Values refer to area.
+https://www.fao.org/faostat/en/#data/RL
+
+FAO, Production of Crops and Livestock Products, processed by Our World in Data.
+Ember, Energy Institute, Pinto et al. and the UK Department for Energy Security
+and Net Zero, electricity generation, processed by Our World in Data.
+Global Carbon Budget, territorial CO₂ emissions, processed by Our World in Data.
+Data credited to third parties retain the terms of their original providers.
+https://ourworldindata.org/how-to-use-our-world-in-data
+
+Sources by measure
+Coffee production — https://ourworldindata.org/grapher/coffee-bean-production
+Cocoa production — https://ourworldindata.org/grapher/cocoa-bean-production
+Banana production — https://ourworldindata.org/grapher/banana-production
+Wheat production — https://ourworldindata.org/grapher/wheat-production
+Maize production — https://ourworldindata.org/grapher/maize-production
+Rice production — https://ourworldindata.org/grapher/rice-production
+Apple production — https://ourworldindata.org/grapher/apple-production
+Tomato production — https://ourworldindata.org/grapher/tomato-production
+Potato production — https://ourworldindata.org/grapher/potato-production
+Orange production — https://ourworldindata.org/grapher/orange-production
+Soybean production — https://ourworldindata.org/grapher/soybean-production
+Avocado production — https://ourworldindata.org/grapher/avocado-production
+Sugar cane production — https://ourworldindata.org/grapher/sugar-cane-production
+Wine production — https://ourworldindata.org/grapher/wine-production
+Population — https://data.worldbank.org/indicator/SP.POP.TOTL
+Urban population share — https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS
+Life expectancy at birth — https://data.worldbank.org/indicator/SP.DYN.LE00.IN
+Fertility rate — https://data.worldbank.org/indicator/SP.DYN.TFRT.IN
+Share of residents aged 65 and over — https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS
+Share of residents under 15 — https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS
+Population density — https://data.worldbank.org/indicator/EN.POP.DNST
+Internet use — https://data.worldbank.org/indicator/IT.NET.USER.ZS
+Mobile subscriptions per 100 people — https://data.worldbank.org/indicator/IT.CEL.SETS.P2
+Forest cover — https://data.worldbank.org/indicator/AG.LND.FRST.ZS
+Agricultural land share — https://data.worldbank.org/indicator/AG.LND.AGRI.ZS
+Land area — https://data.worldbank.org/indicator/AG.LND.TOTL.K2
+Inland water share — https://www.fao.org/faostat/en/#data/RL
+Electricity access — https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS
+Cereal yield — https://data.worldbank.org/indicator/AG.YLD.CREL.KG
+Goods exports — https://data.worldbank.org/indicator/TX.VAL.MRCH.CD.WT
+Goods imports — https://data.worldbank.org/indicator/TM.VAL.MRCH.CD.WT
+Goods and services exports — https://data.worldbank.org/indicator/NE.EXP.GNFS.CD
+Gross domestic product — https://data.worldbank.org/indicator/NY.GDP.MKTP.CD
+GDP per person — https://data.worldbank.org/indicator/NY.GDP.PCAP.CD
+High-tech exports — https://data.worldbank.org/indicator/TX.VAL.TECH.CD
+Airline passengers — https://data.worldbank.org/indicator/IS.AIR.PSGR
+Airline departures — https://data.worldbank.org/indicator/IS.AIR.DPRT
+Resident patent applications — https://data.worldbank.org/indicator/IP.PAT.RESD
+Wind power generation — https://ourworldindata.org/grapher/electricity-prod-source-stacked
+Solar power generation — https://ourworldindata.org/grapher/electricity-prod-source-stacked
+Hydroelectricity — https://ourworldindata.org/grapher/electricity-prod-source-stacked
+Nuclear power generation — https://ourworldindata.org/grapher/electricity-prod-source-stacked
+Coal power generation — https://ourworldindata.org/grapher/electricity-prod-source-stacked
+Gas power generation — https://ourworldindata.org/grapher/electricity-prod-source-stacked
+Annual CO₂ emissions — https://ourworldindata.org/grapher/annual-co2-emissions-per-country
+
+Maps made with Natural Earth, public-domain Admin 0 country boundaries, via
+world-atlas. Simplified for play. The outlines are approximate and imply no
+position on legal status or disputed borders. The islands of Tuvalu come from
+the 1:10m dataset, and other boundaries come from 1:50m.
+https://www.naturalearthdata.com/about/terms-of-use/
+https://github.com/topojson/world-atlas
+
+The landscape artwork and short sound effects were generated for Graphter.
+
+Third-party notices
+
+world-atlas
+
+Copyright 2013-2019 Michael Bostock
+
+Permission to use, copy, modify, and/or distribute this software for any purpose
+with or without fee is hereby granted, provided that the above copyright notice
+and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH
+REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND
+FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT,
+INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS
+OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER
+TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
+THIS SOFTWARE.
+
+flag-icons
+
+The MIT License (MIT)
+
+Copyright (c) 2013 Panayiotis Lipiridis
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies
+of the Software, and to permit persons to whom the Software is furnished to do
+so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+lucide
+
+ISC License
+
+Copyright (c) 2026 Lucide Icons and Contributors
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+---
+
+The following Lucide icons are derived from the Feather project:
+
+airplay, alert-circle, alert-octagon, alert-triangle, aperture, arrow-down-circle, arrow-down-left, arrow-down-right, arrow-down, arrow-left-circle, arrow-left, arrow-right-circle, arrow-right, arrow-up-circle, arrow-up-left, arrow-up-right, arrow-up, at-sign, calendar, cast, check, chevron-down, chevron-left, chevron-right, chevron-up, chevrons-down, chevrons-left, chevrons-right, chevrons-up, circle, clipboard, clock, code, columns, command, compass, corner-down-left, corner-down-right, corner-left-down, corner-left-up, corner-right-down, corner-right-up, corner-up-left, corner-up-right, crosshair, database, divide-circle, divide-square, dollar-sign, download, external-link, feather, frown, hash, headphones, help-circle, info, italic, key, layout, life-buoy, link-2, link, loader, lock, log-in, log-out, maximize, meh, minimize, minimize-2, minus-circle, minus-square, minus, monitor, moon, more-horizontal, more-vertical, move, music, navigation-2, navigation, octagon, pause-circle, percent, plus-circle, plus-square, plus, power, radio, rss, search, server, share, shopping-bag, sidebar, smartphone, smile, square, table-2, tablet, target, terminal, trash-2, trash, triangle, tv, type, upload, x-circle, x-octagon, x-square, x, zoom-in, zoom-out
+
+The MIT License (MIT) (for the icons listed above)
+
+Copyright (c) 2013-present Cole Bemis
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+@fontsource-variable/nunito
+
+Copyright 2014 The Nunito Project Authors (https://github.com/googlefonts/nunito)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.

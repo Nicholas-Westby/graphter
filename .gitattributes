@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.webp binary
+*.mp3 binary
+*.woff2 binary
+public/data/*.json linguist-generated=true
+public/atlas.json linguist-generated=true
+src/places.json linguist-generated=true
+src/catalog.json linguist-generated=true
