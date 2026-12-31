@@ -51,7 +51,13 @@ The landscape artwork and short sound effects were generated for Graphter.
 
 Third-party notices
 `;
-const notices = ['world-atlas', 'flag-icons', 'lucide', '@fontsource-variable/nunito'].map(
+const notices = [
+  'world-atlas',
+  'flag-icons',
+  'lucide',
+  '@fontsource-variable/nunito',
+  '@fontsource-variable/geist',
+].map(
   (pkg) =>
     '\n' +
     pkg +

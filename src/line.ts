@@ -19,7 +19,7 @@ import {
 import { picker, inputHtml } from './picker.ts';
 
 const first = 2000;
-const colors = ['var(--green)', 'var(--blue)', 'var(--amber)', 'var(--purple)', 'var(--slate)'];
+const colors = ['var(--accent)', 'var(--line-2)', 'var(--line-3)', 'var(--line-4)', 'var(--line-5)'];
 const short = new Intl.NumberFormat('en', { notation: 'compact', maximumSignificantDigits: 3 }).format;
 
 export function start(ctx: Context, history: History) {
@@ -39,8 +39,8 @@ export function start(ctx: Context, history: History) {
   )}Data table</button></div><div class="plot"></div><div class="legend"></div>`;
   game.innerHTML = `${
     heading(
-      'Which country is the <em>green line</em>?',
-      'Use the four named countries as clues. The question mark shows your target.',
+      'Which country is <em>highlighted</em>?',
+      'Identify the line marked with a question mark. Use the four named countries as clues.',
     ) + chart
   }<div class="tools"><div class="lives"></div><button id="hint">${icon(
     'hint',
@@ -77,7 +77,7 @@ export function start(ctx: Context, history: History) {
     } to ${t.year}. ${target()} ends at ${value(
       t.values[answer],
       t.unit,
-    )}. Use Data table to explore all values."><defs><linearGradient id="shade" x1="0" y1="0" x2="0" y2="1"><stop stop-color="var(--green)" stop-opacity=".17"/><stop offset="1" stop-color="var(--green)" stop-opacity=".015"/></linearGradient></defs>`;
+    )}. Use Data table to explore all values."><defs><linearGradient id="shade" x1="0" y1="0" x2="0" y2="1"><stop stop-color="var(--accent)" stop-opacity=".17"/><stop offset="1" stop-color="var(--accent)" stop-opacity=".015"/></linearGradient></defs>`;
     for (let i = 0; i <= Math.round((max - min) / tick); i++) {
       const v = min + i * tick;
       svg += `<path d="M${left} ${y(v)}H${right + 4}" stroke="var(--grid)" ${

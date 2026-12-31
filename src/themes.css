@@ -1,0 +1,293 @@
+@font-face {
+  font-family: Geist;
+  src: url('./geist.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: Nunito;
+  src: url('./nunito.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 200 1000;
+  font-display: swap;
+}
+:root {
+  color-scheme: light dark;
+  --bad: light-dark(#b52d45, #ff9cac);
+  --rose: light-dark(#ffeaed, #492739);
+  --success: light-dark(#00785a, #45dbac);
+  --success-text: light-dark(#006343, #77ecc2);
+  --success-bg: light-dark(#dcf8ed, #11473f);
+  --seed: light-dark(#55cc91, #1c936d);
+  --seed-edge: light-dark(#15875b, #79f5bb);
+  --found: light-dark(#247bda, #327ed1);
+  --found-edge: light-dark(#155fa7, #80b7ff);
+  --found-pin: #164aab;
+  --world-coast: var(--coast);
+  --world-land: var(--land);
+  --focus: light-dark(#2253d2, #ffcd60);
+  --shadow: 0 2px 4px #17294a07, 0 14px 46px -10px #0d285c14;
+  --button-shadow: 0 1px 3px #16347024;
+}
+:root[data-theme='light'] {
+  color-scheme: light;
+}
+:root[data-theme='dark'] {
+  color-scheme: dark;
+}
+
+/* The picker samples share the same typography and palette as the game. */
+[data-design='studio'],
+[data-design='field'] {
+  --font: Geist, system-ui, sans-serif;
+  --regular: 440;
+  --medium: 520;
+  --semibold: 570;
+  --bold: 620;
+  --heavy: 650;
+  --headline: 685;
+  --black: 745;
+}
+[data-design='alpine'],
+[data-design='orbit'] {
+  --font: Nunito, ui-rounded, system-ui, sans-serif;
+  --regular: 650;
+  --medium: 750;
+  --semibold: 800;
+  --bold: 850;
+  --heavy: 900;
+  --headline: 950;
+  --black: 1000;
+}
+
+[data-design='studio'] {
+  --logo: url('/studio.svg');
+  --board-radius: 18px;
+  --button-radius: 9px;
+  --ink: light-dark(#101e35, #f1f5ff);
+  --text: light-dark(#2d405b, #d2dff2);
+  --muted: light-dark(#4e607b, #b0c0da);
+  --sub: light-dark(#586781, #abbad5);
+  --card: light-dark(#fff, #152138);
+  --bg: light-dark(#f2f6fc, #0c1425);
+  --soft: light-dark(#f1f5fb, #202f4a);
+  --border: light-dark(#d7dfeb, #344462);
+  --grid: light-dark(#d6dfed, #3c4d68);
+  --strong: light-dark(#a0b1ca, #60789b);
+  --accent: light-dark(#2658d9, #92b6ff);
+  --accent-text: light-dark(#1b46b4, #b0ccff);
+  --tint: light-dark(#e9f0ff, #213a65);
+  --on-accent: light-dark(#fff, #081938);
+  --line-2: light-dark(#009085, #43d4b6);
+  --line-3: light-dark(#bf790e, #ffc05d);
+  --line-4: light-dark(#a06abc, #e1a7f3);
+  --line-5: light-dark(#718499, #9baec4);
+  --sea: light-dark(#deedfb, #10213a);
+  --graticule: light-dark(#c5dcf3, #243959);
+  --land: light-dark(#fcfdff, #475f7e);
+  --coast: light-dark(#a2bbd5, #122c46);
+  --home: light-dark(#779ffe, #426dd9);
+  --home-edge: light-dark(#2559d1, #a8c4ff);
+  --home-pin: #163d9e;
+  --rival: light-dark(#5bd2c0, #148877);
+  --rival-edge: light-dark(#0a847a, #76efdd);
+  --rival-pin: #06695c;
+  --label: light-dark(#425674, #f5f8ff);
+}
+:root[data-design='studio'] body::before,
+:root[data-design='studio'] body::after {
+  content: '';
+  z-index: -1;
+  position: fixed;
+  inset: 0;
+  background: url('/contours.svg') left top / min(54vw, 820px) 100% no-repeat;
+  mask-image: radial-gradient(ellipse 46% 95% at left top, black 10%, transparent 100%);
+  opacity: 0.26;
+}
+:root[data-design='studio'] body::after {
+  transform: rotate(180deg);
+}
+@media (min-width: 761px) {
+  :root[data-design='studio'] .brand {
+    font-size: 28px;
+    letter-spacing: -1.3px;
+    gap: 9px;
+  }
+  :root[data-design='studio'] .brand-mark {
+    width: 39px;
+    height: 39px;
+  }
+}
+:root[data-design='studio'] .mode {
+  border-radius: 8px;
+}
+:root[data-design='studio'] .primary {
+  font-size: 1.04rem;
+  font-weight: var(--bold);
+}
+
+[data-design='alpine'] {
+  --logo: url('/globe.svg');
+  --ink: light-dark(#142f3a, #ecf7fa);
+  --text: light-dark(#304c59, #dae6f0);
+  --muted: light-dark(#516873, #acc2cf);
+  --sub: light-dark(#5e707b, #a5bfcb);
+  --card: light-dark(#fff, #142b3c);
+  --bg: light-dark(#e6faf5, #082236);
+  --soft: light-dark(#f2f7f7, #1d394c);
+  --border: light-dark(#dae4e6, #345265);
+  --grid: light-dark(#d0dce0, #3a586b);
+  --strong: light-dark(#a7bcc1, #57758a);
+  --accent: light-dark(#007b5b, #48dfae);
+  --accent-text: light-dark(#00694e, #72edc6);
+  --tint: light-dark(#def8ed, #114d47);
+  --on-accent: light-dark(#fff, #082926);
+  --line-2: light-dark(#487ae0, #80b0ff);
+  --line-3: light-dark(#c17c12, #ffc759);
+  --line-4: light-dark(#9462d3, #c298ff);
+  --line-5: light-dark(#688697, #98b8cc);
+  --sea: light-dark(#d9f0f8, #102335);
+  --graticule: light-dark(#c4e5ef, #213947);
+  --land: light-dark(#fffbea, #435866);
+  --coast: light-dark(#b5bfb3, #122f3c);
+  --world-coast: light-dark(#acbfbc, #142b3c);
+  --world-land: light-dark(#fbfcf0, #506b77);
+  --home: var(--seed);
+  --home-edge: var(--seed-edge);
+  --home-pin: #007353;
+  --rival: light-dark(#76abf9, #377ace);
+  --rival-edge: light-dark(#2c68bc, #93c3ff);
+  --rival-pin: #1b5aad;
+  --label: light-dark(#606e6d, #e3f0f1);
+  --shadow: 0 5px 0 #15414b17, 0 16px 50px -12px #0b3f4d33;
+  --button-shadow: 0 3px 0 color-mix(in srgb, var(--accent) 70%, #002d30);
+}
+:root[data-design='alpine'] body::before {
+  background: url('/day.webp') center / 100% 100% no-repeat;
+}
+:root[data-design='alpine'][data-theme='dark'] body::before {
+  background-image: url('/night.webp');
+}
+@media (prefers-color-scheme: dark) {
+  :root[data-design='alpine'][data-theme='system'] body::before {
+    background-image: url('/night.webp');
+  }
+}
+
+[data-design='field'] {
+  --logo: url('/compass.svg');
+  --display: Georgia, 'Times New Roman', serif;
+  --board-radius: 8px;
+  --button-radius: 6px;
+  --ink: light-dark(#32261d, #faf0d9);
+  --text: light-dark(#4a392c, #e9dac1);
+  --muted: light-dark(#66533e, #cfc0a5);
+  --sub: light-dark(#685943, #c9b99b);
+  --card: light-dark(#fffbef, #2a221c);
+  --bg: light-dark(#f1e7d1, #1c1713);
+  --soft: light-dark(#f5edd9, #3c3128);
+  --border: light-dark(#d8c7a5, #584735);
+  --grid: light-dark(#ddceb0, #554435);
+  --strong: light-dark(#b89d77, #927950);
+  --accent: light-dark(#a03f1c, #ffa278);
+  --accent-text: light-dark(#883715, #ffba94);
+  --tint: light-dark(#f8e4d1, #523223);
+  --on-accent: light-dark(#fffaf1, #361703);
+  --line-2: light-dark(#377d64, #81d5ab);
+  --line-3: light-dark(#b38017, #f8d681);
+  --line-4: light-dark(#437496, #89b9d8);
+  --line-5: light-dark(#8c7191, #daabdf);
+  --sea: light-dark(#d4e4dc, #1b3434);
+  --graticule: light-dark(#b5cdc0, #29443e);
+  --land: light-dark(#fff3d7, #604f3f);
+  --coast: light-dark(#b9a678, #29201a);
+  --home: light-dark(#ef9d61, #ba6434);
+  --home-edge: light-dark(#973709, #ffbb7e);
+  --home-pin: #89320f;
+  --rival: light-dark(#73bf93, #47826e);
+  --rival-edge: light-dark(#1b7251, #89e8b1);
+  --rival-pin: #2b604b;
+  --label: light-dark(#594633, #fff6e5);
+  --focus: light-dark(#286155, #ffda8b);
+  --shadow: 0 3px 0 #804e3115, 0 14px 35px -10px #57361530;
+}
+:root[data-design='field'] body::before {
+  --rule: light-dark(#9b6b3520, #e5be8814);
+  background-image:
+    linear-gradient(var(--rule) 1px, transparent 1px),
+    linear-gradient(to right, var(--rule) 1px, transparent 1px);
+  background-size: 46px 46px;
+  background-position: center;
+}
+:root[data-design='field'] body::after {
+  content: '';
+  position: fixed;
+  z-index: -1;
+  right: -4vw;
+  bottom: 3vh;
+  width: 26vw;
+  aspect-ratio: 1;
+  background: var(--logo) center / contain no-repeat;
+  opacity: 0.14;
+  transform: rotate(16deg);
+}
+:root[data-design='field'] :is(h1, h2, h3, .brand) {
+  font-family: var(--display);
+  font-weight: 700;
+  letter-spacing: -0.026em;
+}
+:root[data-design='field'] :is(.mode, .map, .tile, .search, .num, .explanation) {
+  border-radius: 5px;
+}
+:root[data-design='field'] #board {
+  border: 1px solid var(--strong);
+  outline: 1px solid var(--border);
+  outline-offset: -6px;
+}
+
+[data-design='orbit'] {
+  --logo: url('/planet.svg');
+  --board-radius: 30px;
+  --button-radius: 30px;
+  --ink: light-dark(#29204e, #f7f2ff);
+  --text: light-dark(#45375f, #e3dbff);
+  --muted: light-dark(#62557c, #c4b7e6);
+  --sub: light-dark(#6f6089, #bfaeda);
+  --card: light-dark(#fffcff, #231c3d);
+  --bg: light-dark(#f2eeff, #120f29);
+  --soft: light-dark(#f1ebff, #332954);
+  --border: light-dark(#e0d5f4, #51416d);
+  --grid: light-dark(#ded5ef, #4c416a);
+  --strong: light-dark(#b6a4d5, #7f6da8);
+  --accent: light-dark(#7141ce, #c0a1ff);
+  --accent-text: light-dark(#5e2ab8, #dbbeff);
+  --tint: light-dark(#efe5ff, #432e6c);
+  --on-accent: light-dark(#fff, #24133f);
+  --line-2: light-dark(#008f99, #44dfdc);
+  --line-3: light-dark(#c27418, #ffc064);
+  --line-4: light-dark(#c85085, #ff90bf);
+  --line-5: light-dark(#4776be, #8dafff);
+  --sea: light-dark(#e7e4ff, #181736);
+  --graticule: light-dark(#d2cafa, #2e2753);
+  --land: light-dark(#fffbff, #5b5380);
+  --coast: light-dark(#b8acd8, #261f46);
+  --home: light-dark(#b78bfd, #8848dd);
+  --home-edge: light-dark(#6c30b0, #dcbcff);
+  --home-pin: #552ba9;
+  --rival: light-dark(#ffb27b, #d37956);
+  --rival-edge: light-dark(#b65029, #ffcd97);
+  --rival-pin: #a2431e;
+  --label: light-dark(#554865, #fffbff);
+  --shadow: 0 4px 0 #7757be24, 0 25px 55px -18px #53309247;
+  --button-shadow: 0 3px 0 light-dark(#512ca0, #8e62df);
+}
+:root[data-design='orbit'] body::before {
+  background:
+    url('/stars.svg') center / 280px 290px,
+    radial-gradient(ellipse 62% 80% at left 20%, light-dark(#dcd2ff, #32245f), transparent),
+    radial-gradient(ellipse 50% 80% at bottom right, light-dark(#ffdce5, #4a214e), transparent);
+}
+:root[data-design='orbit'] :is(.mode, .search) {
+  border-radius: 28px;
+}

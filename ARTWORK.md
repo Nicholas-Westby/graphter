@@ -16,4 +16,7 @@ The built-in Imagegen tool made two original landscape backgrounds. The shipped 
 
 ## Other assets
 
-The globe and pin are an SVG in `public/globe.svg`. The maps and chart are rendered from data. The Sound tool made two original game effects, encoded as mono MP3 for playback on demand. The source acknowledgments for other assets are in `public/credits.txt`.
+The theme switcher uses small SVG illustrations drawn in `src/appearance.ts`. Its palettes share the game's color variables from `src/themes.css`. Studio uses `public/studio.svg` and `public/contours.svg`. Alpine uses `public/globe.svg` and the landscapes above. Field Notes uses `public/compass.svg`. Orbit uses `public/planet.svg` and `public/stars.svg`.
+
+Geist and Nunito are self-hosted variable fonts. Their licenses are in `public/credits.txt`.
+The maps and chart are rendered from data. The Sound tool made two original game effects, encoded as mono MP3 for playback on demand. The source acknowledgments for other assets are in `public/credits.txt`.

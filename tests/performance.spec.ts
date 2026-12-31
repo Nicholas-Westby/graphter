@@ -68,6 +68,13 @@ for (const mode of modes) {
     expect(requests.some((url) => url.endsWith('/atlas.json'))).toBe(
       mode === 'duel' || mode === 'group',
     );
-    expect(requests.some((url) => url.endsWith('.mp3') || url.endsWith('/night.webp'))).toBe(false);
+    // Optional scenery, secondary typography and sounds shouldn't affect a cold visit.
+    expect(
+      requests.filter((url) =>
+        /\.mp3$|\/(night|day)\.webp$|\/(stars|planet|globe|compass)\.svg$|\/(nunito|appearance)-/.test(
+          url,
+        ),
+      ),
+    ).toEqual([]);
   });
 }

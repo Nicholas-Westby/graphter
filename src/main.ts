@@ -118,35 +118,6 @@ help.onclick = () =>
       15,
     )}</a>`,
   );
-const themes = ['system', 'light', 'dark'] as const;
-let theme: (typeof themes)[number] = 'system';
-function themesButton() {
-  const btn = $('#theme');
-  btn.innerHTML = icon(theme, 22);
-  btn.title = `Theme · ${theme}`;
-  btn.setAttribute('aria-label', `Change theme, currently ${theme}`);
-  btn.onclick = () => {
-    dialog(
-      'Theme',
-      `<div class="themes">${themes
-        .map(
-          (t) =>
-            `<button data-theme-choice="${t}" aria-pressed="${theme === t}">${icon(
-              t,
-              23,
-            )}${t[0].toUpperCase()}${t.slice(1)}${theme === t ? icon('check', 18) : ''}</button>`,
-        )
-        .join('')}</div>`,
-    );
-    for (const t of themes)
-      $(`[data-theme-choice="${t}"]`).onclick = () => {
-        theme = t;
-        document.documentElement.dataset.theme = t;
-        themesButton();
-        modal.close();
-      };
-  };
-}
 function filterButton() {
   const active = count(filters) !== count(all);
   $('#filters').innerHTML =
@@ -213,6 +184,14 @@ function showFilters() {
 }
 
 $('#filters').onclick = showFilters;
-themesButton();
+const themesButton = $('#theme');
+themesButton.innerHTML = `${icon('palette', 21)}<span>Themes</span>`;
+themesButton.title = 'Themes';
+themesButton.onclick = async () => {
+  const picker = await import('./appearance.ts').catch(() => null);
+  if (modal.open) return;
+  if (picker) picker.showAppearance();
+  else dialog('Themes', '<p>We couldn’t load the themes. Check your connection and try again.</p>');
+};
 filterButton();
 next();

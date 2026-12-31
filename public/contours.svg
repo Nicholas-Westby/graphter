@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 760" preserveAspectRatio="none">
+  <defs>
+    <path id="b" d="M-260 410C-70 148 82 350 145 189S319 144 452 -114M-250 434C-60 172 92 374 155 213S329 168 462 -90"/>
+    <g id="r">
+      <use href="#b"/><use href="#b" x="20" y="48"/><use href="#b" x="40" y="96"/>
+      <use href="#b" x="60" y="144"/><use href="#b" x="80" y="192"/>
+    </g>
+  </defs>
+  <g fill="none" stroke="#7699df" stroke-width="1">
+    <use href="#r" x="-100" y="-240"/>
+    <use href="#r"/>
+    <use href="#r" x="100" y="240"/>
+    <use href="#r" x="200" y="480"/>
+  </g>
+</svg>

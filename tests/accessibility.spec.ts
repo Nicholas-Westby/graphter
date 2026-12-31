@@ -1,6 +1,6 @@
 import { test, expect, type Page } from '@playwright/test';
 import { AxeBuilder } from '@axe-core/playwright';
-import { begin } from './helper.ts';
+import { begin, snap } from './helper.ts';
 import { modes } from '../src/model.ts';
 
 async function scan(page: Page, where: string) {
@@ -15,7 +15,7 @@ async function scan(page: Page, where: string) {
   expect.soft(issues, where).toEqual([]);
 }
 for (const mode of modes) {
-  test(mode + ' accessibility in both themes, including the reveal', async ({ page }) => {
+  test(mode + ' accessibility in both color modes, including the reveal', async ({ page }) => {
     await page.emulateMedia({ reducedMotion: 'reduce' });
     await begin(page, mode);
     await scan(page, 'light ' + mode);
@@ -60,3 +60,26 @@ test('dialog focus, keyboard escape and country suggestions', async ({ page }) =
   await input.press('Escape');
   await expect(input).toHaveAttribute('aria-expanded', 'false');
 });
+
+for (const style of ['studio', 'alpine', 'field', 'orbit']) {
+  test(style + ' chart and theme controls are accessible in light and dark', async ({ page }) => {
+    await page.emulateMedia({ reducedMotion: 'reduce' });
+    await begin(page, 'line');
+    await page.locator('#theme').click();
+    await page.locator(`[data-design-choice="${style}"]`).click();
+    await page.getByRole('button', { name: 'Apply theme' }).click();
+    for (const colorScheme of ['light', 'dark'] as const) {
+      await page.emulateMedia({ colorScheme });
+      await page.setViewportSize(
+        colorScheme === 'light' ? { width: 1280, height: 800 } : { width: 390, height: 844 },
+      );
+      await scan(page, style + ' ' + colorScheme + ' chart');
+      await page.locator('#theme').click();
+      await expect(page.getByRole('radio', { checked: true })).toHaveCount(2);
+      await scan(page, style + ' ' + colorScheme + ' picker');
+      await snap(page, style + '-picker-' + colorScheme);
+      await page.getByRole('button', { name: 'Cancel' }).click();
+      await expect(page.locator('#theme')).toBeFocused();
+    }
+  });
+}

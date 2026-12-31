@@ -159,6 +159,9 @@ test('mode and topic filters persist but no progress, sound or theme is stored',
   expect(await page.evaluate(() => localStorage.length)).toBe(0);
   await page.locator('#theme').click();
   await page.locator('[data-theme-choice="dark"]').click();
+  await page.locator('[data-design-choice="field"]').click();
+  await page.getByRole('button', { name: 'Apply theme' }).click();
+  await expect(page.locator('html')).toHaveAttribute('data-design', 'field');
   await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
   await page.locator('#sound').click();
   await page.locator('#filters').click();
@@ -172,6 +175,8 @@ test('mode and topic filters persist but no progress, sound or theme is stored',
   await page.locator('#skip').click();
   await page.locator('#submit').click();
   await page.reload();
+  await expect(page.locator('html')).toHaveAttribute('data-theme', 'system');
+  await expect(page.locator('html')).toHaveAttribute('data-design', 'studio');
   await expect(page.locator('.ranking')).toBeVisible();
   await expect(page.locator('.round')).toHaveText('Round 1');
   await expect(page.locator('#sound')).toHaveAttribute('aria-pressed', 'true');
